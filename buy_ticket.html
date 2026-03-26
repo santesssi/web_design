@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy ticket</title>
+</head>
+<body>
+    <h1>Buy ticket</h1>
+
+    <a href="movies.html">Back to the movie list</a>
+    <br><br>
+    <a href="index.html">Back to Home</a>
+    <p>You need to fill out the form↓</p>
+    <form action="buy_ticket.html" method="post" autocomplete="on">
+
+    
+    <fieldset>
+        <legend>Personal Information:</legend>
+
+        <label for="firstname">First name:</label><br>
+        <input type="text" id="firstname" name="Firstname"><br><br>
+
+        <label for="lastname">Last name:</label><br>
+        <input type="text" id="lastname" name="Lastname"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="Email"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="Password"><br><br>
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Choose the film</legend>
+
+        <input type="radio" name="movie" value="Avangers" checked>Avangers<br>
+        <input type="radio" name="movie" value="Avatar" checked>Avatar<br>
+        <input type="radio" name="movie" value="Scary movie" checked>Scary movie<br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Please fill other info</legend>
+
+        <label for="Date">Select date:</label><br>
+        <input type="date" id="Date" name="date"><br><br>
+
+        <label for="seat">Select color of your seat(Yellow-1-3row; Green-4-6 row; Red-7-8 row; Blue-VIP)</label><br>
+        <input type="color" id="seat" name="seat"><br><br>
+
+        <label for="file">If you're a studend, upload your student ID to get discount</label><br>
+        <input type="file" id="file" name="studendID"><br><br>
+
+        <label for="extra">Choose some extra options</label><br>
+        <input type="checkbox" name="Popcorn">Popcorn<br>
+        <input type="checkbox" name="drink">Drink<br>
+        <input type="checkbox" name="3dglasses">3d glasses<br>
+    </fieldset>
+
+    <fieldset>
+        <legend>Read our rules and terms of Service</legend>
+
+        <ul>
+            <li>You can't bring your drink/food </li>
+            <li>Do not drink alco and smoke</li>
+            <li>Entrance with animals is forbidden</li>
+        </ul>
+
+        <label for="terms"></label>
+        <input type="checkbox" id="terms" name="terms" required>I agree to the Terms of Service and rules<br><br>
+    </fieldset>
+
+    <label for="pay">Choose payment method </label><br>
+    <input type="radio" name="pay" value="cash" required>By cash<br>
+    <input type="radio" name="pay" value="applepay" >With Apple Pay<br> 
+
+    <input type="reset" value="Clear Form">
+    <input type="submit" value="Submit and send"
+
+    </form>
+
+<a href="success.html"> Tap</a>
+
+</body>
+</html>
